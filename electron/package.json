@@ -29,7 +29,7 @@
     "tsx": "^4.19.2",
     "unified": "^11.0.5",
     "unist-util-visit": "^5.0.0",
-    "ws": "^8.18.1",
+    "ws": "^8.23.2",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
